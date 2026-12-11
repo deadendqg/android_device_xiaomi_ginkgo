@@ -33,7 +33,6 @@
 
 # IR
 /dev/lirc[0-9]                                                          u:object_r:lirc_device:s0
-/dev/spidev[0-9]\.1                                                     u:object_r:lirc_device:s0
 
 # Sensors HAL
 /vendor/bin/hw/android\.hardware\.sensors-service\.xiaomi-multihal      u:object_r:hal_sensors_default_exec:s0
