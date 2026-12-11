@@ -64,7 +64,7 @@ PRODUCT_PACKAGES += \
 
 # Consumer IR
 PRODUCT_PACKAGES += \
-    android.hardware.ir-service.lineage
+    android.hardware.ir-service.xiaomi
 
 # DebugFS
 PRODUCT_SET_DEBUGFS_RESTRICTIONS := true
@@ -331,7 +331,8 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.nfc.uicc.xml:$(TARGET_COPY_OUT_ODM)/etc/permissions/sku_willow/android.hardware.nfc.uicc.xml
 
 PRODUCT_PACKAGES += \
-    ApertureGinkgo
+    ApertureGinkgo \
+    YAAPSettingsOverlayGinkgo
 
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 28
