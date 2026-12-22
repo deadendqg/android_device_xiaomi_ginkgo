@@ -336,3 +336,6 @@ PRODUCT_SHIPPING_API_LEVEL := 28
 
 # Inherit from vendor blobs
 $(call inherit-product, vendor/xiaomi/ginkgo/ginkgo-vendor.mk)
+
+# Dolby
+$(call inherit-product, hardware/dolby/dolby.mk)
